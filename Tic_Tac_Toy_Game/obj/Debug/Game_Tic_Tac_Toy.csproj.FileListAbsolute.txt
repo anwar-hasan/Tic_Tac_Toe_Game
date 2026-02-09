@@ -1,0 +1,12 @@
+C:\Users\hp\source\repos\Game_Tic_Tac_Toy\bin\Debug\Game_Tic_Tac_Toy.exe.config
+C:\Users\hp\source\repos\Game_Tic_Tac_Toy\bin\Debug\Game_Tic_Tac_Toy.exe
+C:\Users\hp\source\repos\Game_Tic_Tac_Toy\bin\Debug\Game_Tic_Tac_Toy.pdb
+C:\Users\hp\source\repos\Game_Tic_Tac_Toy\obj\Debug\Game_Tic_Tac_Toy.csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\Game_Tic_Tac_Toy\obj\Debug\Game_Tic_Tac_Toy.Properties.Resources.resources
+C:\Users\hp\source\repos\Game_Tic_Tac_Toy\obj\Debug\Game_Tic_Tac_Toy.csproj.GenerateResource.cache
+C:\Users\hp\source\repos\Game_Tic_Tac_Toy\obj\Debug\Game_Tic_Tac_Toy.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\Game_Tic_Tac_Toy\obj\Debug\Game_Tic_Tac_Toy.exe
+C:\Users\hp\source\repos\Game_Tic_Tac_Toy\obj\Debug\Game_Tic_Tac_Toy.pdb
+C:\Users\hp\source\repos\Game_Tic_Tac_Toy\obj\Debug\Game_Tic_Tac_Toy.exe.config
+C:\Users\hp\source\repos\Game_Tic_Tac_Toy\obj\Debug\Game_Tic_Tac_Toy.frmStartGame.resources
+C:\Users\hp\source\repos\Game_Tic_Tac_Toy\obj\Debug\Game_Tic_Tac_Toy.frmLogin.resources

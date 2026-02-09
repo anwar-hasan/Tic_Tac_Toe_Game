@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Game_Tic_Tac_Toy", "Game_Tic_Tac_Toy.csproj", "{5A0F9017-F315-4379-92E1-7E909B6E7170}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5A0F9017-F315-4379-92E1-7E909B6E7170}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A0F9017-F315-4379-92E1-7E909B6E7170}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A0F9017-F315-4379-92E1-7E909B6E7170}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A0F9017-F315-4379-92E1-7E909B6E7170}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C7B2C4CF-20C3-454C-8AAA-9667F2FEE2C4}
+	EndGlobalSection
+EndGlobal
